@@ -10,4 +10,3 @@
   - [Output Example](https://github.com/moshi4/FastDTLmapper/wiki/2.4.-Output-Example-(FastDTLgoea))
 - plot_gain_loss_map (subtool)
   - [Usage](https://github.com/moshi4/FastDTLmapper/wiki/3.1.-Usage-(plot_gain_loss_map))
-  - [Output Example](https://github.com/moshi4/FastDTLmapper/wiki/3.2.-Output-Example-(plot_gain_loss_map))

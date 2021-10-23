@@ -1,4 +1,3 @@
-- [Home](https://github.com/moshi4/FastDTLmapper/wiki)
 - FastDTLmapper
   - [Analysis Pipeline](https://github.com/moshi4/FastDTLmapper/wiki/1.1.-Analysis-Pipeline-(FastDTLmapper))
   - [Output Contents](https://github.com/moshi4/FastDTLmapper/wiki/1.2.-Output-Contents-(FastDTLmapper))
